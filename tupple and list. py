@@ -1,0 +1,15 @@
+# muh alwi
+#nim D0425007
+
+#tuple (tidak bisa di ubah )
+buah = ("apel", "pisang","anggur")
+print("list tuple  : ", buah)
+print("lem 1:", buah[0]) 
+
+#List (bisa diubah )
+hewan = ["bebek", "anjing","kucing"] 
+print("Sebelum diubah:", hewan)
+
+hewan[1] = "monyet"    
+hewan.append("tikus")  
+print("setelah diubah:", hewan)
